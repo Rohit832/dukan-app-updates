@@ -1,0 +1,30 @@
+{
+  "pos": {
+    "versionCode": 1,
+    "versionName": "1.0.0",
+    "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
+    "notes": "Latest Dukaan POS release with stability, reports & billing fixes.",
+    "forceUpdate": false
+  },
+  "customer": {
+    "versionCode": 1,
+    "versionName": "1.0.0",
+    "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-customer-release.apk",
+    "notes": "Latest Dukaan Customer App release.",
+    "forceUpdate": false
+  },
+  "rider": {
+    "versionCode": 1,
+    "versionName": "1.0.0",
+    "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-rider-release.apk",
+    "notes": "Latest Dukaan Rider App release.",
+    "forceUpdate": false
+  },
+  "admin": {
+    "versionCode": 1,
+    "versionName": "1.0.0",
+    "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-admin-release.apk",
+    "notes": "Latest Dukaan Admin App release.",
+    "forceUpdate": false
+  }
+}
