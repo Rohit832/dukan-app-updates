@@ -1,30 +1,30 @@
 {
   "pos": {
-    "versionCode": 2017,
-    "versionName": "1.0.11",
+    "versionCode": 2018,
+    "versionName": "1.0.12",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Prevent double-tap Receive Payment & block overpayment past zero balance.",
+    "notes": "Clean compact Mic icon in Billing search bar & Add Product Name field for fast Hindi voice entry.",
     "forceUpdate": true
   },
   "customer": {
-    "versionCode": 2017,
-    "versionName": "1.0.11",
+    "versionCode": 2018,
+    "versionName": "1.0.12",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-customer-release.apk",
-    "notes": "Synced v1.0.11 release.",
+    "notes": "Synced v1.0.12 release.",
     "forceUpdate": true
   },
   "rider": {
-    "versionCode": 2017,
-    "versionName": "1.0.11",
+    "versionCode": 2018,
+    "versionName": "1.0.12",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-rider-release.apk",
-    "notes": "Synced v1.0.11 release.",
+    "notes": "Synced v1.0.12 release.",
     "forceUpdate": true
   },
   "admin": {
-    "versionCode": 2017,
-    "versionName": "1.0.11",
+    "versionCode": 2018,
+    "versionName": "1.0.12",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-admin-release.apk",
-    "notes": "Synced v1.0.11 release.",
+    "notes": "Synced v1.0.12 release.",
     "forceUpdate": true
   }
 }
