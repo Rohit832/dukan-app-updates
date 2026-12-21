@@ -1,30 +1,30 @@
 {
   "pos": {
-    "versionCode": 2010,
-    "versionName": "1.0.4",
+    "versionCode": 2011,
+    "versionName": "1.0.5",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Fixed OTA Download Timeout + Browser Fallback, Lightweight Compressed PDF Logo, Distinct ORD/INV Numbers & GitHub HTML Bill QR Preview.",
+    "notes": "Instant Local-First Customer Save, Duplicate Khata Prevention & Cleanup, Unified Customer ID (CUS000001) on Bills & OTA Timeout Fix.",
     "forceUpdate": true
   },
   "customer": {
-    "versionCode": 2010,
-    "versionName": "1.0.4",
+    "versionCode": 2011,
+    "versionName": "1.0.5",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-customer-release.apk",
-    "notes": "Fixed OTA Download Timeout & Low-Network Startup.",
+    "notes": "Fast Low-Network Startup & OTA Download Fix.",
     "forceUpdate": true
   },
   "rider": {
-    "versionCode": 2010,
-    "versionName": "1.0.4",
+    "versionCode": 2011,
+    "versionName": "1.0.5",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-rider-release.apk",
-    "notes": "Fixed OTA Download Timeout & Low-Network Startup.",
+    "notes": "Fast Low-Network Startup & OTA Download Fix.",
     "forceUpdate": true
   },
   "admin": {
-    "versionCode": 2010,
-    "versionName": "1.0.4",
+    "versionCode": 2011,
+    "versionName": "1.0.5",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-admin-release.apk",
-    "notes": "Fixed OTA Download Timeout & Low-Network Startup.",
+    "notes": "Fast Low-Network Startup & OTA Download Fix.",
     "forceUpdate": true
   }
 }
