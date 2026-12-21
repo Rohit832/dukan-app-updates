@@ -1,30 +1,30 @@
 {
   "pos": {
-    "versionCode": 2013,
-    "versionName": "1.0.7",
+    "versionCode": 2014,
+    "versionName": "1.0.8",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Auto-recompute Khata balance after removing duplicate bill entries + instant cache-busted OTA update checks.",
+    "notes": "Customer address, cart & checkout fixes + Rider duty, pickup, payment & store deposit/day-close flow.",
     "forceUpdate": true
   },
   "customer": {
-    "versionCode": 2013,
-    "versionName": "1.0.7",
+    "versionCode": 2014,
+    "versionName": "1.0.8",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-customer-release.apk",
-    "notes": "Instant cache-busted OTA update checks.",
+    "notes": "Fixed address map-pin reverse geocoding, edit address, cart/checkout Change address & UPI store_id loading.",
     "forceUpdate": true
   },
   "rider": {
-    "versionCode": 2013,
-    "versionName": "1.0.7",
+    "versionCode": 2014,
+    "versionName": "1.0.8",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-rider-release.apk",
-    "notes": "Instant cache-busted OTA update checks.",
+    "notes": "Fixed Rider duty toggle, pickup->deliver stages, doorstep payment sync, and added Store Cash Deposit & Day Closing.",
     "forceUpdate": true
   },
   "admin": {
-    "versionCode": 2013,
-    "versionName": "1.0.7",
+    "versionCode": 2014,
+    "versionName": "1.0.8",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-admin-release.apk",
-    "notes": "Instant cache-busted OTA update checks.",
+    "notes": "Synced v1.0.8 release.",
     "forceUpdate": true
   }
 }
