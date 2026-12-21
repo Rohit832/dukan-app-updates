@@ -1,30 +1,30 @@
 {
   "pos": {
-    "versionCode": 2015,
-    "versionName": "1.0.9",
+    "versionCode": 2016,
+    "versionName": "1.0.10",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Smart bold-text Product Name, Brand & Category OCR detection from product photo + Khata ledger-to-balance auto-reconciliation.",
+    "notes": "Fixed Khata Detail live refresh (autoDispose + invalidate on Receive Payment/Add Udhaar) and Customer List ledger reconciliation.",
     "forceUpdate": true
   },
   "customer": {
-    "versionCode": 2015,
-    "versionName": "1.0.9",
+    "versionCode": 2016,
+    "versionName": "1.0.10",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-customer-release.apk",
-    "notes": "Synced v1.0.9 release.",
+    "notes": "Synced v1.0.10 release.",
     "forceUpdate": true
   },
   "rider": {
-    "versionCode": 2015,
-    "versionName": "1.0.9",
+    "versionCode": 2016,
+    "versionName": "1.0.10",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-rider-release.apk",
-    "notes": "Synced v1.0.9 release.",
+    "notes": "Synced v1.0.10 release.",
     "forceUpdate": true
   },
   "admin": {
-    "versionCode": 2015,
-    "versionName": "1.0.9",
+    "versionCode": 2016,
+    "versionName": "1.0.10",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-admin-release.apk",
-    "notes": "Synced v1.0.9 release.",
+    "notes": "Synced v1.0.10 release.",
     "forceUpdate": true
   }
 }
