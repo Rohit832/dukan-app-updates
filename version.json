@@ -1,30 +1,30 @@
 {
   "pos": {
-    "versionCode": 2028,
-    "versionName": "1.0.22",
+    "versionCode": 2029,
+    "versionName": "1.0.23",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Unified Gemini->Groq->System voice pipeline with retries, continuous Add Product voice conversation, and per-store Camera & Visitor Logs (Telegram + CCTV Bridge).",
+    "notes": "Exact retail total voice billing (no guessed totals), disambiguation prompt for similar items, and DuckDuckGo + India OpenFoodFacts product image search.",
     "forceUpdate": true
   },
   "customer": {
-    "versionCode": 2028,
-    "versionName": "1.0.22",
+    "versionCode": 2029,
+    "versionName": "1.0.23",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-customer-release.apk",
-    "notes": "Synced v1.0.22 release.",
+    "notes": "Synced v1.0.23 release.",
     "forceUpdate": true
   },
   "rider": {
-    "versionCode": 2028,
-    "versionName": "1.0.22",
+    "versionCode": 2029,
+    "versionName": "1.0.23",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-rider-release.apk",
-    "notes": "Synced v1.0.22 release.",
+    "notes": "Synced v1.0.23 release.",
     "forceUpdate": true
   },
   "admin": {
-    "versionCode": 2028,
-    "versionName": "1.0.22",
+    "versionCode": 2029,
+    "versionName": "1.0.23",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-admin-release.apk",
-    "notes": "Synced v1.0.22 release.",
+    "notes": "Synced v1.0.23 release.",
     "forceUpdate": true
   }
 }
