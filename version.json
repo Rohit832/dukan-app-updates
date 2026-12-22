@@ -1,30 +1,30 @@
 {
   "pos": {
-    "versionCode": 2027,
-    "versionName": "1.0.21",
+    "versionCode": 2028,
+    "versionName": "1.0.22",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Loose & packed voice product entry with missing-detail prompts, camera fallback when no online image, and non-blinking Product Recent Activity.",
+    "notes": "Unified Gemini->Groq->System voice pipeline with retries, continuous Add Product voice conversation, and per-store Camera & Visitor Logs (Telegram + CCTV Bridge).",
     "forceUpdate": true
   },
   "customer": {
-    "versionCode": 2027,
-    "versionName": "1.0.21",
+    "versionCode": 2028,
+    "versionName": "1.0.22",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-customer-release.apk",
-    "notes": "Synced v1.0.21 release.",
+    "notes": "Synced v1.0.22 release.",
     "forceUpdate": true
   },
   "rider": {
-    "versionCode": 2027,
-    "versionName": "1.0.21",
+    "versionCode": 2028,
+    "versionName": "1.0.22",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-rider-release.apk",
-    "notes": "Synced v1.0.21 release.",
+    "notes": "Synced v1.0.22 release.",
     "forceUpdate": true
   },
   "admin": {
-    "versionCode": 2027,
-    "versionName": "1.0.21",
+    "versionCode": 2028,
+    "versionName": "1.0.22",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-admin-release.apk",
-    "notes": "Synced v1.0.21 release.",
+    "notes": "Synced v1.0.22 release.",
     "forceUpdate": true
   }
 }
