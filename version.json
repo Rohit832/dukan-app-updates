@@ -1,30 +1,30 @@
 {
   "pos": {
-    "versionCode": 2036,
-    "versionName": "1.0.30",
+    "versionCode": 2037,
+    "versionName": "1.0.31",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Pre-activated Tapo CCTV Bridge (http://192.168.31.24:8787) for rohitsah835@gmail.com / Jharkhand General Store on billing start.",
+    "notes": "Multi-camera SMART person & motion detection across CAM01-CAM05 on billing start.",
     "forceUpdate": true
   },
   "customer": {
-    "versionCode": 2036,
-    "versionName": "1.0.30",
+    "versionCode": 2037,
+    "versionName": "1.0.31",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-customer-release.apk",
-    "notes": "Synced v1.0.30 release.",
+    "notes": "Synced v1.0.31 release.",
     "forceUpdate": true
   },
   "rider": {
-    "versionCode": 2036,
-    "versionName": "1.0.30",
+    "versionCode": 2037,
+    "versionName": "1.0.31",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-rider-release.apk",
-    "notes": "Synced v1.0.30 release.",
+    "notes": "Synced v1.0.31 release.",
     "forceUpdate": true
   },
   "admin": {
-    "versionCode": 2036,
-    "versionName": "1.0.30",
+    "versionCode": 2037,
+    "versionName": "1.0.31",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-admin-release.apk",
-    "notes": "Synced v1.0.30 release.",
+    "notes": "Synced v1.0.31 release.",
     "forceUpdate": true
   }
 }
