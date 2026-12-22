@@ -1,30 +1,30 @@
 {
   "pos": {
-    "versionCode": 2035,
-    "versionName": "1.0.29",
+    "versionCode": 2036,
+    "versionName": "1.0.30",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Auto-trigger Tapo camera snapshot on billing start (zero extra RTSP load via local hourly recordings) + Cart persistence + Voice AI.",
+    "notes": "Pre-activated Tapo CCTV Bridge (http://192.168.31.24:8787) for rohitsah835@gmail.com / Jharkhand General Store on billing start.",
     "forceUpdate": true
   },
   "customer": {
-    "versionCode": 2035,
-    "versionName": "1.0.29",
+    "versionCode": 2036,
+    "versionName": "1.0.30",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-customer-release.apk",
-    "notes": "Synced v1.0.29 release.",
+    "notes": "Synced v1.0.30 release.",
     "forceUpdate": true
   },
   "rider": {
-    "versionCode": 2035,
-    "versionName": "1.0.29",
+    "versionCode": 2036,
+    "versionName": "1.0.30",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-rider-release.apk",
-    "notes": "Synced v1.0.29 release.",
+    "notes": "Synced v1.0.30 release.",
     "forceUpdate": true
   },
   "admin": {
-    "versionCode": 2035,
-    "versionName": "1.0.29",
+    "versionCode": 2036,
+    "versionName": "1.0.30",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-admin-release.apk",
-    "notes": "Synced v1.0.29 release.",
+    "notes": "Synced v1.0.30 release.",
     "forceUpdate": true
   }
 }
