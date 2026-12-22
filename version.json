@@ -1,30 +1,30 @@
 {
   "pos": {
-    "versionCode": 2023,
-    "versionName": "1.0.17",
+    "versionCode": 2024,
+    "versionName": "1.0.18",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Smart Voice Mic in Low Stock screen (auto-filters customer chatter, adds store & custom items for PDF/Print).",
+    "notes": "Voice Add Product Mic in Product List search bar: extracts short Name, Brand, 10-Category, Ladi/Box units, Prices & online Front+Back images.",
     "forceUpdate": true
   },
   "customer": {
-    "versionCode": 2023,
-    "versionName": "1.0.17",
+    "versionCode": 2024,
+    "versionName": "1.0.18",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-customer-release.apk",
-    "notes": "Synced v1.0.17 release.",
+    "notes": "Synced v1.0.18 release.",
     "forceUpdate": true
   },
   "rider": {
-    "versionCode": 2023,
-    "versionName": "1.0.17",
+    "versionCode": 2024,
+    "versionName": "1.0.18",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-rider-release.apk",
-    "notes": "Synced v1.0.17 release.",
+    "notes": "Synced v1.0.18 release.",
     "forceUpdate": true
   },
   "admin": {
-    "versionCode": 2023,
-    "versionName": "1.0.17",
+    "versionCode": 2024,
+    "versionName": "1.0.18",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-admin-release.apk",
-    "notes": "Synced v1.0.17 release.",
+    "notes": "Synced v1.0.18 release.",
     "forceUpdate": true
   }
 }
