@@ -1,30 +1,30 @@
 {
   "pos": {
-    "versionCode": 2033,
-    "versionName": "1.0.27",
+    "versionCode": 2034,
+    "versionName": "1.0.28",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Hotfix: Restored Gemini & Groq API keys in release build so Voice Conversation in Billing & Product Management works properly.",
+    "notes": "Cart persistence across app close, deduplicated Settings buttons, Visitor Camera shortcut in Reports, and Voice AI (Gemini + Groq).",
     "forceUpdate": true
   },
   "customer": {
-    "versionCode": 2033,
-    "versionName": "1.0.27",
+    "versionCode": 2034,
+    "versionName": "1.0.28",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-customer-release.apk",
-    "notes": "Synced v1.0.27 release.",
+    "notes": "Synced v1.0.28 release.",
     "forceUpdate": true
   },
   "rider": {
-    "versionCode": 2033,
-    "versionName": "1.0.27",
+    "versionCode": 2034,
+    "versionName": "1.0.28",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-rider-release.apk",
-    "notes": "Synced v1.0.27 release.",
+    "notes": "Synced v1.0.28 release.",
     "forceUpdate": true
   },
   "admin": {
-    "versionCode": 2033,
-    "versionName": "1.0.27",
+    "versionCode": 2034,
+    "versionName": "1.0.28",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-admin-release.apk",
-    "notes": "Synced v1.0.27 release.",
+    "notes": "Synced v1.0.28 release.",
     "forceUpdate": true
   }
 }
