@@ -1,30 +1,30 @@
 {
   "pos": {
-    "versionCode": 2038,
-    "versionName": "1.0.32",
+    "versionCode": 2039,
+    "versionName": "1.0.33",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Continuous two-way Voice Conversation loop across Billing, Low Stock, and All Bills (auto-stops when leaving screen or saying stop).",
+    "notes": "Instant SMART camera trigger on Billing screen open + natural conversational greetings/replies in All Bills Voice AI.",
     "forceUpdate": true
   },
   "customer": {
-    "versionCode": 2038,
-    "versionName": "1.0.32",
+    "versionCode": 2039,
+    "versionName": "1.0.33",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-customer-release.apk",
-    "notes": "Synced v1.0.32 release.",
+    "notes": "Synced v1.0.33 release.",
     "forceUpdate": true
   },
   "rider": {
-    "versionCode": 2038,
-    "versionName": "1.0.32",
+    "versionCode": 2039,
+    "versionName": "1.0.33",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-rider-release.apk",
-    "notes": "Synced v1.0.32 release.",
+    "notes": "Synced v1.0.33 release.",
     "forceUpdate": true
   },
   "admin": {
-    "versionCode": 2038,
-    "versionName": "1.0.32",
+    "versionCode": 2039,
+    "versionName": "1.0.33",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-admin-release.apk",
-    "notes": "Synced v1.0.32 release.",
+    "notes": "Synced v1.0.33 release.",
     "forceUpdate": true
   }
 }
