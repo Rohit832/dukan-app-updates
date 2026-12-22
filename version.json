@@ -1,30 +1,30 @@
 {
   "pos": {
-    "versionCode": 2024,
-    "versionName": "1.0.18",
+    "versionCode": 2025,
+    "versionName": "1.0.19",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Voice Add Product Mic in Product List search bar: extracts short Name, Brand, 10-Category, Ladi/Box units, Prices & online Front+Back images.",
+    "notes": "Cleaner bold Thermal & A4 bill layouts (QR default OFF, no clutter, space for handwritten notes) + duplicate-safe Voice restock.",
     "forceUpdate": true
   },
   "customer": {
-    "versionCode": 2024,
-    "versionName": "1.0.18",
+    "versionCode": 2025,
+    "versionName": "1.0.19",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-customer-release.apk",
-    "notes": "Synced v1.0.18 release.",
+    "notes": "Synced v1.0.19 release.",
     "forceUpdate": true
   },
   "rider": {
-    "versionCode": 2024,
-    "versionName": "1.0.18",
+    "versionCode": 2025,
+    "versionName": "1.0.19",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-rider-release.apk",
-    "notes": "Synced v1.0.18 release.",
+    "notes": "Synced v1.0.19 release.",
     "forceUpdate": true
   },
   "admin": {
-    "versionCode": 2024,
-    "versionName": "1.0.18",
+    "versionCode": 2025,
+    "versionName": "1.0.19",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-admin-release.apk",
-    "notes": "Synced v1.0.18 release.",
+    "notes": "Synced v1.0.19 release.",
     "forceUpdate": true
   }
 }
