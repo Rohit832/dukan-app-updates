@@ -1,9 +1,9 @@
 {
   "pos": {
-    "versionCode": 2049,
-    "versionName": "1.0.43",
+    "versionCode": 2050,
+    "versionName": "1.0.44",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Auto-sync ALL captures (App Open, Auto Monitor & Billing) via bridge /history, parallel Telegram uploads (no timeout), Refresh button, and LaunchAgent auto-start after power cut/reboot.",
+    "notes": "Google Photos-style full-screen manual swipe gallery viewer (pinch zoom + Rename/Save/Share) and continuous 1-min camera monitoring strictly while app is open.",
     "forceUpdate": true
   },
   "customer": {
