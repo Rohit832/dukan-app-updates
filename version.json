@@ -1,9 +1,9 @@
 {
   "pos": {
-    "versionCode": 2047,
-    "versionName": "1.0.41",
+    "versionCode": 2048,
+    "versionName": "1.0.42",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Visitor Camera Share/Save/Rename buttons, long-press People tag edit, Month/Year scroll bar, CachedNetworkImage fast loading, and atomic corruption-proof APK download.",
+    "notes": "100% persistent disk image caching across People/Story/Grid/List/Viewer (instant even after app restart & low network), guaranteed left/right Story tap zones + arrows, and power-cut CCTV auto-recovery.",
     "forceUpdate": true
   },
   "customer": {
