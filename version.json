@@ -1,9 +1,9 @@
 {
   "pos": {
-    "versionCode": 2044,
-    "versionName": "1.0.38",
+    "versionCode": 2045,
+    "versionName": "1.0.39",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Fast local voice across all 4 modules (no mic loop), All Bills item/date/time search, Low Stock bilingual PDF + Bing lookup, Bulk OCR supplier/weight/MRP/image, and step-by-step Back navigation.",
+    "notes": "Step-by-step Back navigation (no app exit), instant local Visitor Camera images, clean Low Stock custom cards (-/+ & edit), Bing title lookup, and English/Hindi product-name PDF.",
     "forceUpdate": true
   },
   "customer": {
