@@ -1,30 +1,30 @@
 {
   "pos": {
-    "versionCode": 2042,
-    "versionName": "1.0.36",
+    "versionCode": 2043,
+    "versionName": "1.0.37",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Google Photos-style Visitor Face Gallery with Telegram image rendering, CAM05/3/4 shop priority, and manual photo/group re-tagging.",
+    "notes": "Fix Visitor Camera image rendering: 25s bridge timeout + fast 3-5s bridge analysis so Telegram image_url is always saved and shown.",
     "forceUpdate": true
   },
   "customer": {
-    "versionCode": 2042,
-    "versionName": "1.0.36",
+    "versionCode": 2043,
+    "versionName": "1.0.37",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-customer-release.apk",
-    "notes": "Synced v1.0.36 release.",
+    "notes": "Synced v1.0.37 release.",
     "forceUpdate": true
   },
   "rider": {
-    "versionCode": 2042,
-    "versionName": "1.0.36",
+    "versionCode": 2043,
+    "versionName": "1.0.37",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-rider-release.apk",
-    "notes": "Synced v1.0.36 release.",
+    "notes": "Synced v1.0.37 release.",
     "forceUpdate": true
   },
   "admin": {
-    "versionCode": 2042,
-    "versionName": "1.0.36",
+    "versionCode": 2043,
+    "versionName": "1.0.37",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-admin-release.apk",
-    "notes": "Synced v1.0.36 release.",
+    "notes": "Synced v1.0.37 release.",
     "forceUpdate": true
   }
 }
