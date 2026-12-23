@@ -1,9 +1,9 @@
 {
   "pos": {
-    "versionCode": 2043,
-    "versionName": "1.0.37",
+    "versionCode": 2044,
+    "versionName": "1.0.38",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Fix Visitor Camera image rendering: 25s bridge timeout + fast 3-5s bridge analysis so Telegram image_url is always saved and shown.",
+    "notes": "Fast local voice across all 4 modules (no mic loop), All Bills item/date/time search, Low Stock bilingual PDF + Bing lookup, Bulk OCR supplier/weight/MRP/image, and step-by-step Back navigation.",
     "forceUpdate": true
   },
   "customer": {
