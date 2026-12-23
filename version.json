@@ -1,9 +1,9 @@
 {
   "pos": {
-    "versionCode": 2048,
-    "versionName": "1.0.42",
+    "versionCode": 2049,
+    "versionName": "1.0.43",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "100% persistent disk image caching across People/Story/Grid/List/Viewer (instant even after app restart & low network), guaranteed left/right Story tap zones + arrows, and power-cut CCTV auto-recovery.",
+    "notes": "Auto-sync ALL captures (App Open, Auto Monitor & Billing) via bridge /history, parallel Telegram uploads (no timeout), Refresh button, and LaunchAgent auto-start after power cut/reboot.",
     "forceUpdate": true
   },
   "customer": {
