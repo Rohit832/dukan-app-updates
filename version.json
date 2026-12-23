@@ -1,9 +1,9 @@
 {
   "pos": {
-    "versionCode": 2046,
-    "versionName": "1.0.40",
+    "versionCode": 2047,
+    "versionName": "1.0.41",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Google Photos-style Visitor Gallery + 30-day WhatsApp Status viewer, CAM05/3/4 triggers on app open & billing, and background APK update download.",
+    "notes": "Visitor Camera Share/Save/Rename buttons, long-press People tag edit, Month/Year scroll bar, CachedNetworkImage fast loading, and atomic corruption-proof APK download.",
     "forceUpdate": true
   },
   "customer": {
