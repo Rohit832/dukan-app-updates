@@ -1,9 +1,9 @@
 {
   "pos": {
-    "versionCode": 2054,
-    "versionName": "1.0.48",
+    "versionCode": 2055,
+    "versionName": "1.0.49",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Fixed barcode search auto-scroll & highlight in Product Management (off-screen lazy ListView jump + ensureVisible centering, 4s amber highlight, Open button, leading-zero matching).",
+    "notes": "Real 128-d neural face recognition with 220x220 passport face crops, clothing color search (Hindi/English), all 5 cameras prioritized (CAM05/03/04 high, CAM01/02 normal), bill-linked photos with 1-tap Bill view, and fixed Add Product 21-category matching.",
     "forceUpdate": true
   },
   "customer": {
