@@ -1,9 +1,9 @@
 {
   "pos": {
-    "versionCode": 2060,
-    "versionName": "1.0.54",
+    "versionCode": 2061,
+    "versionName": "1.0.55",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Expanded default categories from 21 to 36 clean Indian kirana & general-store sections including Paan & Tobacco (Gutkha, Cigarette, Beedi, Khaini, Tambaku), Detergent & Laundry (Comfort, Ezee, Surf, Ariel, Ujala), Dishwash & Scrubber, Home & Floor Cleaner, Mosquito & Repellent, Rice & Grains, Dal & Pulses, Atta/Flour/Suji, Baby Care, Women's Hygiene, Health & OTC, and Electrical & Battery.",
+    "notes": "Supplier Profiles & Dropdown (Add Product / Stock-In), 37th category Toys & Sports, improved OpenFoodFacts v2 + Bing Barcode/QR lookup & image auto-linking.",
     "forceUpdate": true
   },
   "customer": {
