@@ -1,9 +1,9 @@
 {
   "pos": {
-    "versionCode": 2056,
-    "versionName": "1.0.50",
+    "versionCode": 2057,
+    "versionName": "1.0.51",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "In-app CCTV Setup Guide with downloadable Mac/Windows setup files, Settings -> AI Brain (Groq/Gemini ON/OFF, keys, priority, voice engine) & Telegram Backup controls, multi-angle 0.60 face deduplication, and separate All / Faces / Bills filter tabs.",
+    "notes": "Khata Add/Edit Udhaar supports old dates, 'Kaun Le Gaya? / Taken By', and Notes (printed cleanly in A4 & 80mm PDF). Visitor Camera now has 3 clean layers with tap-to-watch Story View on every face + high-sensitivity CAM05/03/04 face detection.",
     "forceUpdate": true
   },
   "customer": {
