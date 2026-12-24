@@ -1,9 +1,9 @@
 {
   "pos": {
-    "versionCode": 2057,
-    "versionName": "1.0.51",
+    "versionCode": 2058,
+    "versionName": "1.0.52",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Khata Add/Edit Udhaar supports old dates, 'Kaun Le Gaya? / Taken By', and Notes (printed cleanly in A4 & 80mm PDF). Visitor Camera now has 3 clean layers with tap-to-watch Story View on every face + high-sensitivity CAM05/03/04 face detection.",
+    "notes": "Visitor Camera now has a dedicated Separate Person Profile page for every detected face/person: passport crop, Rename, Mark Admin badge, visits/days/cameras stats, clothing colors, Play Story View, filterable Photos grid, and Linked Bills list (1-tap open bill).",
     "forceUpdate": true
   },
   "customer": {
