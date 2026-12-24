@@ -1,9 +1,9 @@
 {
   "pos": {
-    "versionCode": 2061,
-    "versionName": "1.0.55",
+    "versionCode": 2062,
+    "versionName": "1.0.56",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Supplier Profiles & Dropdown (Add Product / Stock-In), 37th category Toys & Sports, improved OpenFoodFacts v2 + Bing Barcode/QR lookup & image auto-linking.",
+    "notes": "Unlimited billing loop for Printing & Service items (50-60+ copies supported, saved in bills/reports) without affecting inventory valuation, plus Supplier Profiles & Dropdown and Toys & Sports category.",
     "forceUpdate": true
   },
   "customer": {
