@@ -1,9 +1,9 @@
 {
   "pos": {
-    "versionCode": 2058,
-    "versionName": "1.0.52",
+    "versionCode": 2059,
+    "versionName": "1.0.53",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Visitor Camera now has a dedicated Separate Person Profile page for every detected face/person: passport crop, Rename, Mark Admin badge, visits/days/cameras stats, clothing colors, Play Story View, filterable Photos grid, and Linked Bills list (1-tap open bill).",
+    "notes": "Added multi-select Move, Remove (to Unassigned), and Delete controls inside Person Profile plus direct Move/Rename & Remove in Full-Screen viewer. Synced permanently via new bridge /reassign_photos and /delete_photos endpoints (never reverts on sync). Also fixed bridge _HISTORY_LOCK deadlock and stale profile tab counts.",
     "forceUpdate": true
   },
   "customer": {
