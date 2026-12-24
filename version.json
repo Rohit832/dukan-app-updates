@@ -1,9 +1,9 @@
 {
   "pos": {
-    "versionCode": 2050,
-    "versionName": "1.0.44",
+    "versionCode": 2051,
+    "versionName": "1.0.45",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Google Photos-style full-screen manual swipe gallery viewer (pinch zoom + Rename/Save/Share) and continuous 1-min camera monitoring strictly while app is open.",
+    "notes": "CCTV photo picker (Gallery + Live Capture) for customers, 2 mobile numbers support, duplicate phone allowed, structured Normal/With-Items Add Udhaar form, Ledger Timeline Edit/Delete with auto-balance recalculation, and itemized PDF statements (A4 & 80mm).",
     "forceUpdate": true
   },
   "customer": {
