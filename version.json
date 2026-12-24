@@ -1,9 +1,9 @@
 {
   "pos": {
-    "versionCode": 2055,
-    "versionName": "1.0.49",
+    "versionCode": 2056,
+    "versionName": "1.0.50",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Real 128-d neural face recognition with 220x220 passport face crops, clothing color search (Hindi/English), all 5 cameras prioritized (CAM05/03/04 high, CAM01/02 normal), bill-linked photos with 1-tap Bill view, and fixed Add Product 21-category matching.",
+    "notes": "In-app CCTV Setup Guide with downloadable Mac/Windows setup files, Settings -> AI Brain (Groq/Gemini ON/OFF, keys, priority, voice engine) & Telegram Backup controls, multi-angle 0.60 face deduplication, and separate All / Faces / Bills filter tabs.",
     "forceUpdate": true
   },
   "customer": {
