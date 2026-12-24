@@ -1,9 +1,9 @@
 {
   "pos": {
-    "versionCode": 2052,
-    "versionName": "1.0.46",
+    "versionCode": 2053,
+    "versionName": "1.0.47",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "18 simple kirana categories + Custom option, parallel barcode lookup (OpenFoodFacts IN/World, OpenProductsFacts, OpenBeautyFacts, UPCItemDB) + Bing Auto-fill button, and fixed Day Closing & Low Stock Telegram reports via unified keys + CCTV Bridge relay.",
+    "notes": "Settings -> Manage Categories (Add/Edit/Delete custom categories), persistent custom categories in Add Product dropdown, and 21 defaults including Ice Cream, Fruits & Veg, and Printing & Services (plus Muri, Jelly, Scrubber, Jug, Mug, Hanger, Clip).",
     "forceUpdate": true
   },
   "customer": {
