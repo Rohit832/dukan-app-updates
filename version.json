@@ -1,9 +1,9 @@
 {
   "pos": {
-    "versionCode": 2062,
-    "versionName": "1.0.56",
+    "versionCode": 2063,
+    "versionName": "1.0.57",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Unlimited billing loop for Printing & Service items (50-60+ copies supported, saved in bills/reports) without affecting inventory valuation, plus Supplier Profiles & Dropdown and Toys & Sports category.",
+    "notes": "Instant offline-first Add/Edit Product Save (eliminates TimeoutException and duplicate entries), accurate 37-category auto-detection on photo/barcode scan, and Kg/Gram valuation fix.",
     "forceUpdate": true
   },
   "customer": {
