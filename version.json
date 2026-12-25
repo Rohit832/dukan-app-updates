@@ -1,9 +1,9 @@
 {
   "pos": {
-    "versionCode": 2064,
-    "versionName": "1.0.58",
+    "versionCode": 2065,
+    "versionName": "1.0.59",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Unified Kg/Liter/Meter unit architecture: fixes loose item pricing (no \u20b90/Gram), 500g/1Kg quick chips, packed Box/Piece & Bag purchase stock-in, COGS profit math, and live valuation.",
+    "notes": "Khata customer photo preview & Camera/Gallery/CCTV edit, Billing category reorder (Adjust), Quick Counter (Bhuja \u20b910-\u20b960, Nariyal Pani & custom user mixes), and Egg/Fruits/Juice rates.",
     "forceUpdate": true
   },
   "customer": {
