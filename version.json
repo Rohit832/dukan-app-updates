@@ -1,9 +1,9 @@
 {
   "pos": {
-    "versionCode": 2068,
-    "versionName": "1.0.62",
+    "versionCode": 2069,
+    "versionName": "1.0.63",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Wide-level Khata search (amount, mobile, item, date, note), compact collapsible profile header with single-line Assign/Follow-up buttons, Overdue & Credit Limit toggle, multi-page Select All Collection PDF/Thermal print, and hardened Khata calculation & RLS security.",
+    "notes": "Clean, scannable Low Stock / Khatam restock checklist UI (no strikethrough, 1-tap Select All / मेरी लिस्ट filter, quick qty steppers, and sticky bottom PDF/WhatsApp/Custom Item bar).",
     "forceUpdate": true
   },
   "customer": {
