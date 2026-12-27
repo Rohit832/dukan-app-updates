@@ -1,9 +1,9 @@
 {
   "pos": {
-    "versionCode": 2066,
-    "versionName": "1.0.60",
+    "versionCode": 2067,
+    "versionName": "1.0.61",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Auto sales category sorting, HD Khata UI & Cloudinary storage settings, smart 24x7 AI CCTV person/vehicle/animal alerts & multi-face clustering.",
+    "notes": "Multi-photo swipeable Khata customer gallery, simplified passbook statements with bold item names, redesigned Low Stock & restock UI, and upgraded 24x7 AI CCTV bridge.",
     "forceUpdate": true
   },
   "customer": {
