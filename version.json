@@ -1,9 +1,9 @@
 {
   "pos": {
-    "versionCode": 2070,
-    "versionName": "1.0.64",
+    "versionCode": 2071,
+    "versionName": "1.0.65",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Crystal-clean Low Stock HD UI (fixed non-sliding tabs, decluttered bottom dock & card row, and sleek Bottom Sheets for + Stock preview, Custom Item, Qty Keypad, and PDF/WhatsApp/Telegram share).",
+    "notes": "Calm ultra-minimal Suppliers & Supplier Profile UI with live payable balance & purchase bills ledger, stock value & margin % insights, batch multi-select product linking, 1-tap unlink, and WhatsApp order sheets.",
     "forceUpdate": true
   },
   "customer": {
