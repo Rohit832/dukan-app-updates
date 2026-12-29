@@ -1,9 +1,9 @@
 {
   "pos": {
-    "versionCode": 2072,
-    "versionName": "1.0.66",
+    "versionCode": 2073,
+    "versionName": "1.0.67",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Crystal 5-screen upgrade: Ultra-compact High Demand analytics, live Day Closing galla & variance sheets, readable Audit Log diffs, All Bills 3-segment & Custom Date filters, Visitor Camera vertical faces/stories grids, plus CCTV Person & Face detection fix.",
+    "notes": "Responsive Supplier cards (fixed Call button & multi-column tablet layout), decluttered Visitor Camera header & spacious search bar, 120Hz smooth scrolling (SliverGrid + zero-rebuild scroll indicator), persistent per-person CCTV profiles archive, and uniform responsive search/action controls across all screens.",
     "forceUpdate": true
   },
   "customer": {
