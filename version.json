@@ -1,9 +1,9 @@
 {
   "pos": {
-    "versionCode": 2073,
-    "versionName": "1.0.67",
+    "versionCode": 2074,
+    "versionName": "1.0.68",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Responsive Supplier cards (fixed Call button & multi-column tablet layout), decluttered Visitor Camera header & spacious search bar, 120Hz smooth scrolling (SliverGrid + zero-rebuild scroll indicator), persistent per-person CCTV profiles archive, and uniform responsive search/action controls across all screens.",
+    "notes": "Upgraded Reports Summary (Sales, Profit, Customers, Net Margin), Unified Expenses, 1-tap Inventory Valuation cost fix, direct Out-of-Stock velocity view, live Top Selling card, ProductList SafeArea fix, and instant 0ms local loading.",
     "forceUpdate": true
   },
   "customer": {
