@@ -1,9 +1,9 @@
 {
   "pos": {
-    "versionCode": 2074,
-    "versionName": "1.0.68",
+    "versionCode": 2075,
+    "versionName": "1.0.69",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Upgraded Reports Summary (Sales, Profit, Customers, Net Margin), Unified Expenses, 1-tap Inventory Valuation cost fix, direct Out-of-Stock velocity view, live Top Selling card, ProductList SafeArea fix, and instant 0ms local loading.",
+    "notes": "Audio AI Multi-Cam Fusion (Shop CAM01/03/04/05 vs Home CAM02 Photo-Only), Bridge Token Lock & QR Pairing, Unidentified Item Lookup, Full 30-Day Chronological Visitor Stories & 1-Command Onboarding.",
     "forceUpdate": true
   },
   "customer": {
