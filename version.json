@@ -1,9 +1,9 @@
 {
   "pos": {
-    "versionCode": 2076,
-    "versionName": "1.0.70",
+    "versionCode": 2077,
+    "versionName": "1.0.71",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Offline Whisper C++ large-v3-turbo Metal STT + Multi-Cam Audio Fusion (CAM01/03/04/05), FairFace Gender & Pure Face Isolation (no Khata auto-link), CAM02 Motion Noise Fix, Zero-Flicker Reports & Realtime Alerts.",
+    "notes": "Audio AI Phase 1 multi-cam review & correction, CAM05 mic gain fix, 7-day audio auto-prune, and Visitor Camera blank S-placeholder photo fix.",
     "forceUpdate": true
   },
   "customer": {
