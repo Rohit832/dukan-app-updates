@@ -1,9 +1,9 @@
 {
   "pos": {
-    "versionCode": 2080,
-    "versionName": "1.0.74",
+    "versionCode": 2081,
+    "versionName": "1.0.75",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Clean Sales & Reports UI (no circular badges or horizontal scroll), separated Sales & Profit navigation, Google Material icons, and full 7-section PDF/CSV exports.",
+    "notes": "Bundled offline Hindi PDF fonts, clickable Cash/UPI/Card/Credit sub-pages, complete PDF/CSV/Print exports across all screens, stricter Audio AI accuracy & alerts silenced.",
     "forceUpdate": true
   },
   "customer": {
