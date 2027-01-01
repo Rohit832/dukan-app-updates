@@ -1,9 +1,9 @@
 {
   "pos": {
-    "versionCode": 2075,
-    "versionName": "1.0.69",
+    "versionCode": 2076,
+    "versionName": "1.0.70",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Audio AI Multi-Cam Fusion (Shop CAM01/03/04/05 vs Home CAM02 Photo-Only), Bridge Token Lock & QR Pairing, Unidentified Item Lookup, Full 30-Day Chronological Visitor Stories & 1-Command Onboarding.",
+    "notes": "Offline Whisper C++ large-v3-turbo Metal STT + Multi-Cam Audio Fusion (CAM01/03/04/05), FairFace Gender & Pure Face Isolation (no Khata auto-link), CAM02 Motion Noise Fix, Zero-Flicker Reports & Realtime Alerts.",
     "forceUpdate": true
   },
   "customer": {
