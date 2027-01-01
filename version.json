@@ -1,9 +1,9 @@
 {
   "pos": {
-    "versionCode": 2079,
-    "versionName": "1.0.73",
+    "versionCode": 2080,
+    "versionName": "1.0.74",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Audio AI Edit/Delete + AI Summary, crisp product names, smart non-spam alerts, and smooth Sales & Reports scrolling.",
+    "notes": "Clean Sales & Reports UI (no circular badges or horizontal scroll), separated Sales & Profit navigation, Google Material icons, and full 7-section PDF/CSV exports.",
     "forceUpdate": true
   },
   "customer": {
