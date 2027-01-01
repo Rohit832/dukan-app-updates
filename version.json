@@ -1,9 +1,9 @@
 {
   "pos": {
-    "versionCode": 2078,
-    "versionName": "1.0.72",
+    "versionCode": 2079,
+    "versionName": "1.0.73",
     "apkUrl": "https://github.com/Rohit832/dukan-app-updates/releases/latest/download/app-arm64-v8a-pos-release.apk",
-    "notes": "Offline cache & auto-reconnect sync, automatic LAN API key sync, clean face verification, and MP4 audio reprocessing.",
+    "notes": "Audio AI Edit/Delete + AI Summary, crisp product names, smart non-spam alerts, and smooth Sales & Reports scrolling.",
     "forceUpdate": true
   },
   "customer": {
